@@ -1,0 +1,15 @@
+member_casual,day_of_week,rides,mean_min
+casual,Monday,249693,18.1
+casual,Tuesday,252158,15.7
+casual,Wednesday,249131,15.1
+casual,Thursday,263344,15.7
+casual,Friday,334143,17.6
+casual,Saturday,463930,20.4
+casual,Sunday,349541,20.7
+member,Monday,554891,11.8
+member,Tuesday,647022,11.7
+member,Wednesday,631466,11.6
+member,Thursday,613668,11.6
+member,Friday,580022,12.0
+member,Saturday,519210,13.4
+member,Sunday,421377,13.2
